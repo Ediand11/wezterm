@@ -87,6 +87,27 @@ config.keys = {
 		mods = "SUPER|OPT",
 		action = wezterm.action.ActivatePaneDirection("Down"),
 	},
+	-- ресайз панелей: ctrl+option+стрелка
+	{
+		key = "LeftArrow",
+		mods = "CTRL|OPT",
+		action = wezterm.action.AdjustPaneSize({ "Left", 3 }),
+	},
+	{
+		key = "RightArrow",
+		mods = "CTRL|OPT",
+		action = wezterm.action.AdjustPaneSize({ "Right", 3 }),
+	},
+	{
+		key = "UpArrow",
+		mods = "CTRL|OPT",
+		action = wezterm.action.AdjustPaneSize({ "Up", 3 }),
+	},
+	{
+		key = "DownArrow",
+		mods = "CTRL|OPT",
+		action = wezterm.action.AdjustPaneSize({ "Down", 3 }),
+	},
 	-- закрыть текущую панель: cmd+W
 	{
 		key = "w",
